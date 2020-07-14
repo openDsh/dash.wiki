@@ -4,7 +4,7 @@
     * [Qt-gstreamer](https://github.com/robert5974/intelligent-auto/wiki/Qt-gstreamer)
     * [Packages](https://github.com/robert5974/intelligent-auto/wiki/Packages)
   * [Running](https://github.com/robert5974/intelligent-auto/wiki/Running)
-    * [Additional-consideration](htttps://github.com/robert5974/intelligent-auto/wiki/Additional-considerations)
+    * [Additional-consideration](htttps://github.com/robert5974/intelligent-auto/wiki/Additional-consideration)
   * [UI](https://github.com/robert5974/intelligent-auto/wiki/UI)
     * [OpenAuto Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-OpenAuto-Tab)
     * [Media Player Tab](https://github.com/robert5974/intelligent-auto/wiki/Usage%3A-MediaPlayer-Tab)
