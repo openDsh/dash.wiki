@@ -1,12 +1,12 @@
-# Intelligent-Auto -- Home
+# Dashboard -- Home
 
-Welcome to the Intelligent-Auto Wiki, the primary location for documentation.
+Welcome to the OpenDash Dashboard Wiki, the primary location for documentation.
 
 ![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo-color-green.png)
 
 **Please note:**
 
-As of **June 2020**, Intelligent-Auto is early level software and is sometimes developing faster than this wiki is updated.
+As of **June 2020**, the dash is early level software and is sometimes developing faster than this wiki is updated.
 The wiki is limited to Github's Wiki software.
 
 If any content seems inaccurate, outdated, or if you are experiencing a problem you cannot resolve through reading this Wiki, please create an issue.
