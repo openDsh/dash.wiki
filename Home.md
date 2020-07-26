@@ -2,7 +2,7 @@
 
 Welcome to the OpenDash Dashboard Wiki, the primary location for documentation.
 
-![ia home](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo-color-green.png)
+<img src="https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/od_logo-color-green.png" width="100">
 
 **Please note:**
 
