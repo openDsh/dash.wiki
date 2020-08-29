@@ -1,4 +1,4 @@
-Building the IA Dash will create the ```ia``` binary in ~/intelligent-auto/bin/.  
+Building OpenDash will create the ```ia``` binary in ~/dash/bin/.  
 Depending on what you're running it on, you may need to make some adjustments to your system.
 
 **Some things to consider when configuring your system:**
@@ -40,7 +40,7 @@ _**NOTE - This rule allows for any USB device to be opened in R/W mode by any ap
 **Run the Application**
 
 ```
-cd ~/intelligent-auto/bin
+cd ~/dash/bin
 
 ./ia
 ```
