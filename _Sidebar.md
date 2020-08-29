@@ -4,7 +4,7 @@
     * [Qt-gstreamer](https://github.com/robert5974/dash/wiki/Qt-gstreamer)
     * [Packages](https://github.com/robert5974/dash/wiki/Packages)
   * [Running](https://github.com/robert5974/dash/wiki/Running)
-    * [Additional-consideration](htttps://github.com/robert5974/dash/wiki/Additional-consideration)
+    * [Additional-consideration](https://github.com/robert5974/dash/wiki/Additional-consideration)
   * [UI](https://github.com/robert5974/dash/wiki/UI)
     * [OpenAuto Tab](https://github.com/robert5974/dash/wiki/Usage%3A-OpenAuto-Tab)
     * [Media Player Tab](https://github.com/robert5974/dash/wiki/Usage%3A-MediaPlayer-Tab)
