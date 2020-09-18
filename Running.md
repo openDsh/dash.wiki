@@ -28,7 +28,9 @@ sudo nano openauto.rules
 ```
 2. Copy and paste the below rule:
 
-```SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP="plugdev"```
+```
+SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP="plugdev"
+```
 
 3. If you have the official Raspberry Pi 7" touchscreen, add the following rule as well (if not, skip this step):
 
