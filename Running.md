@@ -30,9 +30,14 @@ sudo nano openauto.rules
 
 SUBSYSTEM=="usb", ATTR{idVendor}=="*", ATTR{idProduct}=="*", MODE="0660", GROUP="plugdev"
 
-3. Save the file by pressing **Ctrl+x**, press **y** to accept the filename, then press **Enter**
+3. If you have the official Raspberry Pi 7" touchscreen, add the following rule as well (if not, skip this step):
 
-4. Reboot your device.
+# udev rules to allow write access to all users for Raspberry Pi 7" Touch Screen
+SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness"_
+
+4. Save the file by pressing **Ctrl+x**, press **y** to accept the filename, then press **Enter**
+
+5. Reboot your device.
 
 _**NOTE - This rule allows for any USB device to be opened in R/W mode by any app installed on the system. It is considered unsecure.**_
 
