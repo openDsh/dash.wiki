@@ -5,6 +5,7 @@
     * [Packages](https://github.com/robert5974/dash/wiki/Packages)
   * [Running](https://github.com/robert5974/dash/wiki/Running)
     * [Additional-consideration](https://github.com/robert5974/dash/wiki/Additional-consideration)
+    * [Lessons Learned](https://github.com/robert5974/dash/wiki/Lessons-Learned)
   * [UI](https://github.com/robert5974/dash/wiki/UI)
     * [OpenAuto Tab](https://github.com/robert5974/dash/wiki/Usage%3A-OpenAuto-Tab)
     * [Media Player Tab](https://github.com/robert5974/dash/wiki/Usage%3A-MediaPlayer-Tab)
