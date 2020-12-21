@@ -9,7 +9,7 @@
   * [UI](https://github.com/robert5974/dash/wiki/UI)
     * [OpenAuto Tab](https://github.com/robert5974/dash/wiki/Usage%3A-OpenAuto-Tab)
     * [Media Player Tab](https://github.com/robert5974/dash/wiki/Usage%3A-MediaPlayer-Tab)
-    * [ODB-II Tab](https://github.com/robert5974/dash/wiki/Usage%3A-ODB-II-Tab)
+    * [Data Tab](https://github.com/robert5974/dash/wiki/Usage%3A-ODB-II-Tab)
     * [App Launcher Tab](https://github.com/robert5974/dash/wiki/Usage%3A-App-Launcher-Tab)
     * [Settings Tab](https://github.com/robert5974/dash/wiki/Usage%3A-Settings-Tab)
   * [Roadmap](https://github.com/robert5974/dash/wiki/Roadmap)
