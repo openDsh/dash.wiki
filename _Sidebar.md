@@ -7,11 +7,12 @@
     * [Additional-consideration](https://github.com/openDsh/dash/wiki/Additional-consideration)
     * [Lessons Learned](https://github.com/openDsh/dash/wiki/Lessons-Learned)
   * [UI](https://github.com/openDsh/dash/wiki/UI)
-    * [OpenAuto Tab](https://github.com/openDsh/dash/wiki/Usage%3A-OpenAuto-Tab)
-    * [Media Player Tab](https://github.com/openDsh/dash/wiki/Usage%3A-MediaPlayer-Tab)
-    * [Data Tab](https://github.com/openDsh/dash/wiki/Usage%3A-ODB-II-Tab)
-    * [App Launcher Tab](https://github.com/openDsh/dash/wiki/Usage%3A-App-Launcher-Tab)
-    * [Settings Tab](https://github.com/openDsh/dash/wiki/Usage%3A-Settings-Tab)
+    * [OpenAuto Page](https://github.com/openDsh/dash/wiki/Usage%3A-OpenAuto-Page)
+    * [Media Player Page](https://github.com/openDsh/dash/wiki/Usage%3A-MediaPlayer-Page)
+    * [Vehicle Page](https://github.com/openDsh/dash/wiki/Usage%3A-Vehicle-Page)
+    * [Camera Page](https://github.com/openDsh/dash/wiki/Usage%3A-Camera-Page)
+    * [App Launcher Page](https://github.com/openDsh/dash/wiki/Usage%3A-App-Launcher-Page)
+    * [Settings Page](https://github.com/openDsh/dash/wiki/Usage%3A-Settings-Page)
   * [Roadmap](https://github.com/openDsh/dash/wiki/Roadmap)
 
 

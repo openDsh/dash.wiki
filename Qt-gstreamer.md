@@ -1,5 +1,7 @@
 The following instructions will build the Qt video library to use instead of the OMX library. 
 
+Note that the install script will run through these steps. This page remains for those wishing to install manually.
+
 1. Install the pre-requisite packages:
 
 ```
