@@ -12,7 +12,10 @@ cd dash
 ```
 ./install.sh
 ```
-The install script will install all required components for dash.
+The install script will:
+ * install all required components for dash (via `apt-get`)
+ * clone other required repositories in the same folder as `dash` (so the one above `install.sh`
+ * build all the necessary parts
 
 Additionally, on a Raspberry Pi, the install script will make necessary configuration changes within raspi-config for optimal performance. 
 
