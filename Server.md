@@ -1,5 +1,5 @@
 # Info
-server will accept WebSocket connections on port **54545** (thats `0xD511` (DSH) in decimal)
+will accept WebSocket connections on port **54545** (thats `0xD511` (DSH) in decimal)
 
 # API
 * mode : string
