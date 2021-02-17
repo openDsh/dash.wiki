@@ -13,6 +13,8 @@
     * [Camera Page](https://github.com/openDsh/dash/wiki/Usage%3A-Camera-Page)
     * [App Launcher Page](https://github.com/openDsh/dash/wiki/Usage%3A-App-Launcher-Page)
     * [Settings Page](https://github.com/openDsh/dash/wiki/Usage%3A-Settings-Page)
+  * [Services](https://github.com/openDsh/dash/wiki/Services)
+    * [Server](https://github.com/openDsh/dash/wiki/Server)
   * [Roadmap](https://github.com/openDsh/dash/wiki/Roadmap)
 
 
