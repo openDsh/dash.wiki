@@ -23,7 +23,7 @@ will accept WebSocket connections on port **54545** (thats `0xD511` (DSH) in dec
 
 # Getting
 
-send an array of each key (listed under `API`), get an object of each key:value
+send an array of each key (listed under `API`), get an object of each key:value 
 
 ## Examples
 
@@ -37,7 +37,7 @@ dash.send(JSON.stringify(["mode", "color"]));
 
 # Setting
 
-send an object of each key:value (listed under `API`) to set
+send an object of each key:value (listed under `API`) to update
 
 ## Examples
 
