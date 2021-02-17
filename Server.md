@@ -25,7 +25,7 @@ This service is disabled by default. It can be toggled on the Settings Page unde
 
 # Getting
 
-send an array of each key (listed under `API`), get an object of each key:value 
+send an array of keys, get an object of each key:value 
 
 ## Examples
 
@@ -46,7 +46,7 @@ dash.send(JSON.stringify(["mode", "color"]));
 
 # Setting
 
-send an object of each key:value (listed under `API`) to update
+send an object of each key:value to update
 
 ## Examples
 
