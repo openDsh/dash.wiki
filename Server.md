@@ -1,7 +1,9 @@
 # Info
+
 will accept WebSocket connections on port **54545** (thats `0xD511` (DSH) in decimal)
 
 # API
+
 * mode : string
   * "Light"
   * "Dark"
@@ -33,6 +35,13 @@ send an array of each key (listed under `API`), get an object of each key:value
 let dash = new WebSocket("ws://localhost:54545");
 dash.onmessage = function (event){ console.log(event.data); };
 dash.send(JSON.stringify(["mode", "color"]));
+```
+
+```
+{
+    "color": "#8bcc9f",
+    "mode": "Dark"
+}
 ```
 
 # Setting
