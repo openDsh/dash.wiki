@@ -12,11 +12,11 @@ This service is disabled by default. It can be toggled on the Settings Page unde
   * ARGB (e.g "#ff112233")
   * color name (e.g "blue")
 * curr_page : int
-  * index of current page
+  * index of active page
 * brightness : int
-  * plz only send values between 76 and 255 🙂
+  * plz only set between 76 and 255 🙂
 * volume : int
-  * plz only send values between 0 and 100 🙂
+  * plz only set between 0 and 100 🙂
 * pageX [`X` is the page's index] : bool
   * page availability
 * pages : array of strings
