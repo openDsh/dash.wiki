@@ -23,7 +23,7 @@ This service is disabled by default. It can be toggled on the Settings Page unde
   * all pages* (e.g. _page0_, _page1_, _page2_, ...))
   * not settable
 
-\* For reference, these are the current pages (indexed) in Dash: Android Auto, Media, Vehicle, Camera, Launcher, Settings
+\* For reference, these are the current pages (indexed): Android Auto, Media, Vehicle, Camera, Launcher, Settings
 
 # Getting
 
