@@ -1,6 +1,6 @@
-# Info
+Accepts WebSocket connections on port **54545** (thats `0xD511` [DSH] in decimal)
 
-will accept WebSocket connections on port **54545** (thats `0xD511` (DSH) in decimal)
+This service is disabled by default. It can be toggled on the Settings Page under the _Main_ tab
 
 # API
 
