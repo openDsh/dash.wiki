@@ -11,7 +11,7 @@ This service is disabled by default. It can be toggled on the Settings Page unde
   * RGB (e.g "#112233")
   * ARGB (e.g "#ff112233")
   * color name (e.g "blue")
-* curr_page : int
+* page : int
   * index of active page
 * brightness : int
   * plz only set between 76 and 255 🙂
