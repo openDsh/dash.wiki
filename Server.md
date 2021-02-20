@@ -19,9 +19,10 @@ This service is disabled by default. It can be toggled on the Settings Page unde
   * plz only set between 0 and 100 🙂
 * pageX [`X` is the page's index] : object(bool, string)
   * page availability and name
+  * only availability is settable
 * pages : array of object(bool, string, string)
   * availability, key, and name of all pages
-  * READ ONLY PROPERTY
+  * not settable
 
 # Getting
 
