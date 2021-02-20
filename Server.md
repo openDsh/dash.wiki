@@ -17,13 +17,11 @@ This service is disabled by default. It can be toggled on the Settings Page unde
   * plz only set between 76 and 255 🙂
 * volume : int
   * plz only set between 0 and 100 🙂
-* pageX [`X` is the page's index] : bool
-  * page availability
-* pages : array of strings
-  * all pages\* (e.g. _page0_, _page1_, _page2_, ...))
+* pageX [`X` is the page's index] : object(bool, string)
+  * page availability and name
+* pages : array of object(bool, string, string)
+  * availability, key, and name of all pages
   * READ ONLY PROPERTY
-
-\* For reference, these are the current pages (indexed): Android Auto, Media, Vehicle, Camera, Launcher, Settings
 
 # Getting
 
