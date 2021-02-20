@@ -4,29 +4,28 @@ This service is disabled by default. It can be toggled on the Settings Page unde
 
 # API
 
-* mode : string
+* mode : string => string
   * "Light"
   * "Dark"
-* color : string
+* color : string => string
   * RGB (e.g "#112233")
   * ARGB (e.g "#ff112233")
   * color name (e.g "blue")
-* page : int
+* page : int => int
   * index of active page
-* brightness : int
+* brightness : int => int
   * plz only set between 76 and 255 🙂
-* volume : int
+* volume : int => int
   * plz only set between 0 and 100 🙂
-* pageX [`X` is the page's index] : object(bool, string)
+* pageX [`X` is the page's index] : bool => object(bool, string)
   * page availability and name
   * only availability is settable
-* pages : array of object(bool, string, string)
+* pages : _ => array of object(bool, string, string)
   * availability, key, and name of all pages
-  * not settable
 
 # Getting
 
-send an array of keys, get an object of each key:value 
+send an array of keys, get an object of each key:value
 
 ## Examples
 
@@ -47,7 +46,7 @@ dash.send(JSON.stringify(["mode", "color"]));
 
 # Setting
 
-send an object of each key:value to update
+send an object of each key:value to update, get each updated key:value
 
 ## Examples
 
