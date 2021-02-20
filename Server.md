@@ -54,5 +54,11 @@ send an object of each key:value to update, get each updated key:value
 
 ```javascript
 let dash = new WebSocket("ws://localhost:54545");
-dash.send(JSON.stringify({"mode": "Dark"}));
+dash.send(JSON.stringify({"mode": "Light"}));
+```
+
+```
+{
+    "mode": "Light"
+}
 ```
