@@ -1,4 +1,5 @@
   * [Home](https://github.com/openDsh/dash/wiki/Home)
+  * [FAQ](https://github.com/openDsh/dash/wiki/FAQ)
   * [Building](https://github.com/openDsh/dash/wiki/Building)
     * [Raspberry-Pi](https://github.com/openDsh/dash/wiki/Raspberry-Pi)
     * [Qt-gstreamer](https://github.com/openDsh/dash/wiki/Qt-gstreamer)
