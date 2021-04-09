@@ -1,0 +1,4 @@
+
+| Phone (OS) | Pi4B 2G | Pi4B 4G |
+| --- | --- | --- |
+| Samsung Note 8 (Android 9) | AA Works - wired and wireless; BT Audio playback; | AA Works - wired and wireless; BT Audio playback; |
