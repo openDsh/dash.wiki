@@ -86,6 +86,8 @@ Once these settings are applied, connect your phone to the bluetooth of the devi
 
 If using the Autoconnect Last Device setting of OpenAuto, upon the next launch of dash, OpenAuto will attempt to connect to your phone automatically.
 
+## Toggle Full Screen Mode
+Double Click (or tap) anywhere on the screen while in the openauto tab to toggle between fullscreen and standard views of openauto.
 
 ## Themes on Page
 ### Dark Theme
