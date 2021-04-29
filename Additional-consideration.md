@@ -1,7 +1,7 @@
 # Additional Considerations
 
 Future contributions and changes may require documentation to be expanded.  All that information will be documented here.
-**NOTE:** _The install script will create and configure all of the items below except for the brightness module (because not everyone has that display)._
+**NOTE:** _The install script will create and configure all of the items below except for the brightness module and socketcan functionality (because not everyone has that display or setup)._
 
 **Some things to consider when configuring your system:**
 
@@ -48,5 +48,82 @@ SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness"_
 ### 4. Save the file by pressing **Ctrl+x**, press **y** to accept the filename, then press **Enter**
 
 ### 5. Reboot your device.
+  
+  
+
+
+## Enable Socketcan Functionality (Raspberry Pi)
+
+### Socketcan via SPI
+##### 1. Install Can-Utils:   
+```
+sudo apt install -y can-utils libsocketcan2 libsocketcan-dev
+```  
+##### 2. Append /boot/config.txt with:   
+```
+# CAN-BUS Overlay
+dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
+dtoverlay=mcp2515-can1,oscillator=8000000,interrupt=26  # Optional 
+dtparam=spi=on
+```
+##### 2. Append /etc/network/interfaces with:   
+```
+auto can0  
+iface can0 inet manual
+   pre-up /sbin/ip link set can0 type can bitrate 125000 triple-sampling on restart-ms 100
+   up /sbin/ifconfig can0 up txqueuelen 125
+   down /sbin/ifconfig can0 down
+```
+```
+auto can1      # Optional
+iface can1 inet manual    
+   pre-up /sbin/ip link set can1 type can bitrate 500000 triple-sampling on restart-ms 100   
+   up /sbin/ifconfig can1 up txqueuelen 500  
+   down /sbin/ifconfig can1 down
+```      
+##### 4. Reboot:
+```
+sudo reboot
+```      
+##### 5a. Check Hardware & Network Status:  
+```
+dmesg | grep mcp && ifconfig | grep can  
+```  
+##### 5b. Successful Result:  
+```
+[    3.139428] mcp251x spi0.1 can0: MCP2515 successfully initialized.    
+[    3.150549] mcp251x spi0.0 can1: MCP2515 successfully initialized.    
+can0: flags=193<UP,RUNNING,NOARP>  mtu 16   
+can1: flags=193<UP,RUNNING,NOARP>  mtu 16  
+```  
+### Socketan via Serial USB Device  
+##### 1. Install Can-Utils:   
+```  
+sudo apt install -y can-utils libsocketcan2 libsocketcan-dev
+```  
+##### 2. Append /etc/network/interfaces with:   
+```
+auto slcan0  
+ iface can0 inet manual  
+    pre-up /bin/slcand -o -s 500000 /dev/ttyACM0 && sbin/ip link set up slcan0  
+    up /sbin/ifconfig slcan0 up      
+    down /sbin/ifconfig slcan0 down
+```      
+##### 3. Reboot & Connect USB Device  :  
+```
+sudo reboot
+```     
+##### 4a. Check Hardware & Network Status:
+```
+ifconfig | grep can
+```
+##### 4b. Successful Result:
+```
+slcan0: flags=193<UP,RUNNING,NOARP>  mtu 16
+```
+
+### OBDII/ELM327  
+#### TBC  
+
 
 
