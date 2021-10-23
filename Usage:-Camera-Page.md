@@ -2,6 +2,10 @@
 
 Dash's Camera Page allows you to view a live camera feed - for instance, a backup camera.
 
+##Screenshot
+
+![](https://github.com/openDsh/dash/blob/develop/docs/imgs/camera_tab_dark.png)
+
 The settings are explained in detail below.
 
 ### Settings:
