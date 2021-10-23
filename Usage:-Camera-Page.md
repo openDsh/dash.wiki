@@ -1,4 +1,4 @@
-# Vehicle Page
+# Camera Page
 
 Dash's Camera Page allows you to view a live camera feed - for instance, a backup camera.
 
