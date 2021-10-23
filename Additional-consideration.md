@@ -54,6 +54,7 @@ SUBSYSTEM=="backlight",RUN+="/bin/chmod 666 /sys/class/backlight/%k/brightness"_
 
 ## Enable Socketcan Functionality (Raspberry Pi)
 
+
 ### Socketcan via SPI
 ##### 1. Install Can-Utils:   
 ```
@@ -66,6 +67,8 @@ dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=25
 dtoverlay=mcp2515-can1,oscillator=8000000,interrupt=26  # Optional 
 dtparam=spi=on
 ```
+##### NOTE:  The dtoverlay for your device may differ.  Refer to your CAN device documentation.
+
 ##### 2. Append /etc/network/interfaces with:   
 ```
 auto can0  
