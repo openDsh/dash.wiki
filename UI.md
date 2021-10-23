@@ -12,7 +12,7 @@ There are currently **6** pages:
 6. Settings
 
 The Pages are defined further within the sidebar individually.
-![](https://github.com/robert5974/intelligent-auto/blob/master/docs/imgs/labeled_tabs_.png)
+![](https://github.com/openDsh/dash/blob/develop/docs/imgs/openauto_tab_dark.png)
 
 ## Control Buttons
 Within the bottom bar there are **2** control buttons and a small area for the Quick View.  The 2 buttons available are:
