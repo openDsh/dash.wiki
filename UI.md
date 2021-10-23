@@ -27,3 +27,13 @@ The **Quick View** is an optional area for the following slider bars:
 3. Controls (*Encompasses the above, along with a dark/light theme toggle button*)
 
 The **Quick View** can be toggled to the preferred setting in the Layout tab of the Settings page.
+
+### Customizing
+
+When attempting to customize the UI, writing a plugin, creating a new feature, or whatever the use case is, here are some useful tidbits of information to get going.
+
+The theming for dash is all read in from a CSS file: [CSS Stylesheets](https://github.com/openDsh/dash/blob/develop/assets/stylesheets/).
+
+The accent color is exposed via `palette(base)` and `palette(alternate-base)` (a slightly lighter variant of the accent color).
+
+Dash is organized to seperate any "core" code from the GUI code.  For example, the icons are placed on the main window, so you can find them in app/window.cpp.  The size of those buttons is set via the arbiter. [Window Icon Size](https://github.com/openDsh/dash/blob/develop/src/app/window.cpp#L70)
