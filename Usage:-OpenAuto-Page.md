@@ -39,7 +39,7 @@ Note that this _usually_ fails.
 
 **Autoconnect Last Device**
 
-​	When using Android Auto Wireless, this setting will make OpenAuto attempt to connect to the last phone used with Android Auto Wireless upon Dash launch. 
+​	When using Android Auto Wireless (See setup below), this setting will make OpenAuto attempt to connect to the last phone used with Android Auto Wireless upon Dash launch. 
 
 **Touchscreen**
 
