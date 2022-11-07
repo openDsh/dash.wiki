@@ -57,7 +57,7 @@ To configure this setting, the device running Dash must either be emitting a hot
 
 Your device must also have bluetooth capabilities.
 
-Configuring of this feature is done manually, within `openauto.ini`
+Configuring of this feature is done manually, within `~/openauto.ini`
 
 Fill in these settings as appropriate
 
