@@ -3,12 +3,13 @@
 
 ### Compatibility
 - Tested with Raspberry Pi 4B
-  - Touchscreen works
-  - Brightness control using [ddcutil](https://www.ddcutil.com/) works
+  - Touchscreen works.
+  - Brightness control using [ddcutil](https://www.ddcutil.com/) works.
 
 ### Configuration
-- Worked out of the box
+- Worked out of the box.
 
 ### Troubleshooting
 Black borders on display
-- Comment out `dtoverlay=vc4-kms-v3d` in your config.txt file
+- Add `overscan_scale=1` to your config.txt file.
+- Make sure `disable_overscan=1` is commented out.
