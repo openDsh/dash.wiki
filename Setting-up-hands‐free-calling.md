@@ -1,6 +1,6 @@
 # Requirements
 * Microphone
-* External Bluetooth adapter (Rested adapters below)
+* External Bluetooth adapter (Rested adapters below)* Some Pi's do support calling, try removing ofono before buying an adapter
   * TP-LINK UB4A
 # Setup
 
