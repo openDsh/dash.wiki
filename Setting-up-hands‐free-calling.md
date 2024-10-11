@@ -1,6 +1,6 @@
 # Requirements
 * Microphone
-* External Bluetooth adapter (Rested adapters below)* Some Pi's do support calling, try removing ofono before buying an adapter
+* External Bluetooth adapter (Tested adapters below)* Some Pi's do support calling, try removing ofono before buying an adapter
   * TP-LINK UB4A
 # Setup
 
@@ -30,3 +30,9 @@ Reboot!
 6. Once you attempt to connect to your Pi, you should see a prompt appear on both the Pi and the phone asking you to confirm a pin.  Confirm the Pin on the Pi first!.
 7. Wait 10 - 15 seconds, and close any remaining Bluetooth connection prompts.
 8. Confirm that audio and calling works.
+
+# Troubleshooting
+
+### Can't hear other person, but they can hear me.
+
+This can be caused by having both the microphone and audio output connected to the same sound card, try connecting to another sound card (or the internal one)
